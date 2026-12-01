@@ -7,7 +7,8 @@ function Modal() {
 
     return (
         <div>
-            <img src={image} className="small" onClick={() => setOpen(true)}
+            <img src={image}
+                className="small" onClick={() => setOpen(true)}
                 style={{ display: open ? "none" : "block" }}
             />
             {
